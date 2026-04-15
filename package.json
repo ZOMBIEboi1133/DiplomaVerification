@@ -1,0 +1,44 @@
+{
+  "name": "diploma-verification-blockchain",
+  "version": "1.0.0",
+  "description": "Blockchain-based diploma verification system",
+  "main": "index.js",
+  "scripts": {
+    "compile": "hardhat compile",
+    "deploy:sepolia": "hardhat run scripts/deploy.ts --network sepolia",
+    "deploy:local": "hardhat run scripts/deploy.ts --network localhost",
+    "verify": "hardhat verify",
+    "test": "hardhat test",
+    "coverage": "hardhat coverage",
+    "node": "hardhat node",
+    "clean": "hardhat clean",
+    "flatten": "hardhat flatten contracts/DiplomaVerification.sol > DiplomaVerification_flat.sol",
+    "gas-report": "REPORT_GAS=true hardhat test"
+  },
+  "keywords": [
+    "blockchain",
+    "ethereum",
+    "diploma",
+    "certificate",
+    "verification",
+    "solidity"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^3.0.0",
+    "@nomicfoundation/hardhat-verify": "^2.0.0",
+    "@typechain/ethers-v6": "^10.0.0",
+    "@typechain/hardhat": "^6.0.0",
+    "@types/node": "^20.0.0",
+    "hardhat": "^2.17.0",
+    "hardhat-gas-reporter": "^1.0.9",
+    "solidity-coverage": "^0.8.0",
+    "typechain": "^8.3.0",
+    "typescript": "^5.0.0"
+  },
+  "dependencies": {
+    "@openzeppelin/contracts": "^4.9.3",
+    "ethers": "^6.7.1"
+  }
+}
